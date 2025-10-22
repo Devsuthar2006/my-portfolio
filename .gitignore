@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+*.log
+dist/
+.vercel/
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
